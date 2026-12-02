@@ -6,10 +6,10 @@
   "model": "Xiaomi MiTV-MOOQ0",
   "android": "10",
   "flavor": "normal",
-  "app": "TV Audio Delay 3.14",
+  "app": "TV Audio Delay 3.19",
   "activated": true,
-  "free": true,
+  "free": false,
   "exp": 0,
   "first_seen": 1796224405051,
-  "last_seen": 1796224405051
+  "last_seen": 1796242151154
 }

@@ -1,0 +1,15 @@
+{
+  "id": "0C:55:32:02:25:6B",
+  "mac": "0C:55:32:02:25:6B",
+  "serial": "1234567890",
+  "android_id": "d591a24bff376f29",
+  "model": "winsat AmlogicS905X3",
+  "android": "9",
+  "flavor": "aosp",
+  "app": "TV Audio Box 3.20",
+  "activated": false,
+  "free": false,
+  "exp": 0,
+  "first_seen": 1796291827375,
+  "last_seen": 1796291827375
+}

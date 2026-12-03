@@ -7,9 +7,9 @@
   "android": "14",
   "flavor": "other",
   "app": "TV Audio Box 3.20",
-  "activated": false,
+  "activated": true,
   "free": false,
   "exp": 0,
   "first_seen": 1796300234875,
-  "last_seen": 1796300234875
+  "last_seen": 1796300980597
 }

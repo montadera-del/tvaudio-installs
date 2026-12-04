@@ -2,14 +2,14 @@
   "id": "0C:55:32:02:62:13",
   "mac": "0C:55:32:02:62:13",
   "serial": "",
-  "android_id": "863ef030aab20206",
+  "android_id": "33bcb8c1b1481fc3",
   "model": "Google Google",
   "android": "14",
   "flavor": "other",
-  "app": "TV Audio Box 3.16",
-  "activated": false,
+  "app": "TV Audio Box 3.22",
+  "activated": true,
   "free": false,
   "exp": 0,
-  "first_seen": 1796227082355,
-  "last_seen": 1796227082355
+  "first_seen": 1796421583444,
+  "last_seen": 1796421583444
 }

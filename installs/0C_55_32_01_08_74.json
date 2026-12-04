@@ -6,10 +6,10 @@
   "model": "Google rk322x-box",
   "android": "7.1.2",
   "flavor": "tiger",
-  "app": "TV Audio Box 3.23",
+  "app": "TV Audio Box 3.24",
   "activated": true,
   "free": false,
-  "exp": 0,
+  "exp": 1828040399999,
   "first_seen": 1796245357758,
-  "last_seen": 1796404677810
+  "last_seen": 1796405476968
 }
